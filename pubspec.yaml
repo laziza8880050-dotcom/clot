@@ -1,0 +1,33 @@
+name: clot
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  
+  image_gallery_saver_plus: ^4.0.1
+  adaptive_theme: ^3.7.2
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.3
+  get_storage: ^2.1.1
+  google_fonts: ^8.0.1
+  dio: ^5.9.1
+  connectivity_plus: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+   - assets/images/
+   - assets/icons/
